@@ -255,7 +255,7 @@ The current version focuses primarily on the **frontend interface and user exper
 
 ## 👩‍💻 Author
 
-**Radia**
+**Radia Mahbub**
 
 **Computer Science & Engineering | Full-Stack Web Developer**
 
