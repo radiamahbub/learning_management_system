@@ -100,16 +100,28 @@ The goal is to make the learning platform feel **welcoming, professional, and ea
 
 ## 🛠️ Technologies
 
-> Update this section according to the technologies actually used in your repository.
+### Frontend Development
+- **HTML5** — Website structure and semantic markup
+- **CSS3** — Styling and responsive design
+- **JavaScript** — Interactive functionality
+- **Bootstrap** — Responsive layouts and UI components
+- **Font Awesome** — Icons
+- **Google Fonts** — Typography
 
-* **HTML5** — Website structure
-* **CSS3** — Styling and responsive design
-* **JavaScript** — Interactive functionality
-* **Bootstrap** — Responsive layout and UI components
-* **Font Awesome** — Icons
-* **Google Fonts** — Typography
+### Backend Development
+- **PHP** — Server-side programming
+- **Laravel** — PHP web application framework
+- **MySQL** — Relational database management
 
----
+### Development Concepts
+- Responsive Web Design
+- Frontend & Backend Integration
+- Database Design & Management
+- MVC Architecture
+- CRUD Operations
+- RESTful API Fundamentals
+
+
 
 ## 📂 Project Structure
 
